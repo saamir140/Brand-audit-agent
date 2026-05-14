@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Brand Audit Agent — by Saamir Liaquat</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-brand">
+    <div class="header-logo">S</div>
+    <div>
+      <div class="header-name">Brand Audit Agent</div>
+      <div class="header-sub">by Saamir Liaquat</div>
+    </div>
+  </div>
+  <div class="header-badge">AI-Powered ⚡</div>
+</div>
+
+<div class="main">
+  <div class="sidebar">
+    <div class="form-title">Brand Details</div>
+    <div class="form-sub">Fill in brand ki details — AI poora audit karega.</div>
+
+    <div class="field">
+      <label>Brand Name *</label>
+      <input type="text" id="brandName" placeholder="e.g. PumpItUp"/>
+    </div>
+    <div class="field">
+      <label>Product Name *</label>
+      <input type="text" id="productName" placeholder="e.g. Gold Rush Slingback"/>
+    </div>
+    <div class="field">
+      <label>Product Price (Rs.) *</label>
+      <input type="text" id="productPrice" placeholder="e.g. 2,799"/>
+    </div>
+    <div class="field">
+      <label>Target Audience *</label>
+      <input type="text" id="targetAudience" placeholder="e.g. Pakistani women, age 20-38"/>
+    </div>
+    <div class="field">
+      <label>Current Headline / Title</label>
+      <input type="text" id="currentHeadline" placeholder="e.g. Gold Rush Slingback Block Heel..."/>
+    </div>
+    <div class="field">
+      <label>Current Ad Copy / Caption</label>
+      <textarea id="currentAd" rows="3" placeholder="Current ad copy ya caption paste karo..."></textarea>
+    </div>
+    <div class="field">
+      <label>Main Selling Points</label>
+      <input type="text" id="sellingPoints" placeholder="e.g. COD, free delivery, block heel"/>
+    </div>
+    <div class="field">
+      <label>Current Problems (optional)</label>
+      <textarea id="problems" rows="3" placeholder="Kya theek nahi chal raha..."></textarea>
+    </div>
+    <div class="field">
+      <label>Platform</label>
+      <select id="platform">
+        <option>Facebook + Instagram (COD)</option>
+        <option>TikTok Shop</option>
+        <option>Daraz</option>
+        <option>Own Website (Shopify)</option>
+        <option>WhatsApp Business</option>
+      </select>
+    </div>
+
+    <button class="btn-audit" id="auditBtn" onclick="runAudit()">⚡ Run Full Brand Audit</button>
+
+    <div class="divider-line"></div>
+    <div class="tip"><strong>Tip:</strong> Jitni zyada details — utna specific audit milega.</div>
+  </div>
+
+  <div class="output" id="output">
+    <div class="welcome">
+      <div class="welcome-icon">🔍</div>
+      <h2>Brand Audit Agent</h2>
+      <p>Brand details bharein — AI complete marketing audit karega. Mistakes, fixes, hooks, ad script — sab kuch.</p>
+      <div class="welcome-steps">
+        <div class="ws"><div class="ws-num">1</div>Left panel mein details bharein</div>
+        <div class="ws"><div class="ws-num">2</div>Run Audit button dabayein</div>
+        <div class="ws"><div class="ws-num">3</div>Complete audit report milega</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
